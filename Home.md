@@ -1,1 +1,4 @@
-Welcome to the lunch-buddy wiki!
+Welcome to the LunchBuddy Wiki!
+
+# LunchBuddy Design Documents 
+
