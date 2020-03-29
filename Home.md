@@ -6,6 +6,6 @@ Welcome to the LunchBuddy Wiki!
 
 * [MVP List](https://github.com/jchen143/lunch-buddy/wiki/MVP-List)
 * [Schema](https://github.com/jchen143/lunch-buddy/wiki/schema)
-* [Sample State]()
+* [Sample State](https://github.com/jchen143/lunch-buddy/wiki/Sample-State)
 * [Frontend routes and components]()
 * [Backend routes]()
