@@ -17,11 +17,13 @@
 |id         | integer | not null, primary key|
 |name      | string  | not null|
 |description      | string  | not null|
+|size      | string  | not null|
 |restaurant_id| string| not null|
 |created_at|datetime|not null|
 |updated_at|datetime| not null|
 * restaurant_id references restaurants
 * index on restaurant_id
+* size inclusion: {in: [small, medium, large]}
 
  **Restaurants**
 |column name|data type|details|
