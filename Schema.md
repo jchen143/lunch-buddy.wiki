@@ -4,7 +4,6 @@
 |id         | integer | not null, primary key|
 |email      | string  | not null, indexed, unique|
 |password_digest| string| not null|
-|restaurant_owner| boolean| not null|
 |session_token|string|not null|
 |location|string|not null|
 |created_at|datetime|not null|
