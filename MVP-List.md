@@ -13,6 +13,6 @@
 * Restaurant Users can post what meal they want to provide on a given day and upload their own picture
 ## 6. Search/Filter by Criteria
 * Diner Users can filter by size/favorites
-##7. View Past meals
+## 7. View Past meals
 * Diner Users can view past meals and add them to their favorites list 
 ## 8. Production README
