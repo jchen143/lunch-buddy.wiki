@@ -47,7 +47,7 @@
 * diner_id references users 
 * lunch_id references lunches
 * index on diner_id
-*index on lunch_id 
+* index on lunch_id 
 
 
 
