@@ -51,5 +51,17 @@
 * index on diner_id
 * index on lunch_id 
 
+ **Favorites**
+|column name|data type|details|
+|-----------|---------|-------|
+|id         | integer | not null, primary key|
+|diner_id      | integer  | not null|
+|reservation_id      | integer  | not null|
+|created_at|datetime|not null|
+|updated_at|datetime| not null|
 
+* diner_id references users 
+* reservation_id references reservation
+* uniqueness constraint on pair: [diner_id, reservation_id]
+* index on [diner_id, reservation_id]
 
