@@ -8,8 +8,8 @@ Our components are organized as follows:
 
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
-+ `/ (real site redirects to /covid19`
-   + `covid19 ad or request sign up/send email component`  
++ `/`
+   + `sign up/send email component`  
 + `/login`
    + `SessionForm`
 + `/signup`
