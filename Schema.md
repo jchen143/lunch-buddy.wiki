@@ -17,6 +17,7 @@
 |id         | integer | not null, primary key|
 |name      | string  | not null|
 |description      | string  | not null|
+|image_url     | string  | not null|
 |size      | string  | not null|
 |restaurant_id| string| not null|
 |created_at|datetime|not null|
