@@ -18,9 +18,9 @@ The following routes, defined in `App`, will render components between `NavBar` 
    + `Reservation form modal`
    + `LunchIndex`
       + `LunchIndexItem`
-+ `/my-account/lunch
++ `/my-account/lunch`
    + `ProfileComponent` (Has a Link to Cancel Plan Component) 
-+ `/my-account/lunch/cancel
++ `/my-account/lunch/cancel`
    + `CancelPlanComponent`
 + `/history`
    + `ReservationIndex`
