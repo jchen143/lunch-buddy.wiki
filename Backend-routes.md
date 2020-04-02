@@ -24,6 +24,6 @@
 + `DELETE /api/reservations` - cancel reservations 
 
 ### `favorites`
-+ `GET /api/favorites` - logged in user can look at all their favorites
-+ `POST /api/favorites` - favorite a meal 
-+ `DELETE /api/favorites` - delete a meal from your favorites list
++ `GET /api/users/:user_id/favorites` - logged in user can look at all their favorites
++ `POST /api/users/:user_id/favorites` - favorite a meal 
++ `DELETE /api/users/:user_id/favorites` - delete a meal from your favorites list
