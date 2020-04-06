@@ -36,10 +36,8 @@
 |id         | integer | not null, primary key|
 |name      | string  | not null|
 |location      | string  | not null|
-|owner_id| string| not null, indexed|
 |created_at|datetime|not null|
 |updated_at|datetime| not null|
-* owner_id references users
 * has_many : lunches
 
  **Reservations**
