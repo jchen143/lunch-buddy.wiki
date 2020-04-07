@@ -53,6 +53,7 @@
   ui: {
     loading: true/false
     modal: modal1 (for the reservation form) 
+    tempEmail: forsignup@gmail.com
   },
   errors: {
     session: ["Incorrect username/password combination"],
