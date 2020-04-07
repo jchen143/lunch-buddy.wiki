@@ -55,7 +55,7 @@
     modal: modal1 (for the reservation form) 
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    session: ["Incorrect username/password combination"],
     reservationForm: ["Cannot make multiple reservations in a day"],
     reservationForm: ["No remaining meals"]
   },
