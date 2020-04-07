@@ -60,6 +60,9 @@
     reservationForm: ["Cannot make multiple reservations in a day"],
     reservationForm: ["No remaining meals"]
   },
-  session: { currentUserId: 25 }
+  session: { 
+      currentUserId: 25,
+      temp_email: thisisatemporaryemail@gmail.com 
+   }
 }
 ```
