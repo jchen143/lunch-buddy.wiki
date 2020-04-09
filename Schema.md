@@ -21,6 +21,7 @@
 |image_url     | string  | not null|
 |size      | string  | not null, inclusion: {in: [small, medium, large]}|
 |restaurant_id| string| not null, indexed|
+|reservation_id| string| not null, indexed|
 |created_at|datetime|not null|
 |updated_at|datetime| not null|
 * restaurant_id references restaurants
