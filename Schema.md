@@ -6,6 +6,7 @@
 |password_digest| string| not null|
 |session_token|string|not null, unique|
 |location|string|not null, default (dropdown option): Manhattan|
+|remaining_meals|integer|not null, default 30|
 |created_at|datetime|not null|
 |updated_at|datetime| not null|
 * has_many :lunches, through: reservations
