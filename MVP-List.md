@@ -12,8 +12,8 @@
 ## 4. Reserve Meals (04/12/2020, 2 days)
 * Logged in Diner Users can reserve a meal (depending on how many available meals they have on their account and the daily limit) and the time frame they want to pick it up 
 * Logged in Diner Users can cancel or update their reservations up until 10:30 AM the day of the reservation 
-## 6. Search/Filter by Criteria (04/14/2020, 2 days) 
+## 5. Search/Filter by Criteria (04/14/2020, 2 days) 
 * Diner Users can filter by size/favorites 
-## 7. View Past meals (04/16/2020, 1 day)
+## 6. View Past meals (04/16/2020, 1 day)
 * Diner Users can view past meals and add them to their favorites list 
-## 8. Production README (04/09/2020 .5 days)
+## 7. Production README (04/09/2020 .5 days)
